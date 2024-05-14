@@ -1,5 +1,5 @@
 # GeoCLEWs
-**Revised code:** [Junoh Bede](https://github.com/junohBede) [Yalda Saedi](https://github.com/Ysaedi) <br />
+**Revised code:** [Junoh Bede](https://github.com/junohBede), [Yalda Saedi](https://github.com/Ysaedi) <br />
 **Supervision:** [Taco Niet](https://github.com/tniet) <br />
 **Funding** [Mitacs](https://www.mitacs.ca/en) and [Catalyste+](https://www.catalysteplus.org/)
 
